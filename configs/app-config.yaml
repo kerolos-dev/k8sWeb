@@ -1,0 +1,9 @@
+# configmap-app.yaml
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: dev
+data:
+  APP_ENV: "production"
+  APP_DEBUG: "false"
